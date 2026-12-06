@@ -1,0 +1,63 @@
+{
+    "name": "misaf/vendra-phone",
+    "description": "International user profile phone numbers for Vendra",
+    "license": "MIT",
+    "type": "vendra-module",
+    "keywords": [
+        "laravel",
+        "filamentphp",
+        "misaf",
+        "vendra",
+        "phone"
+    ],
+    "authors": [
+        {
+            "name": "Ehsan Mahmoodi",
+            "email": "misaf.1990@gmail.com",
+            "role": "Developer"
+        }
+    ],
+    "homepage": "https://github.com/misaf/vendra-phone",
+    "support": {
+        "issues": "https://github.com/misaf/vendra-phone/issues",
+        "source": "https://github.com/misaf/vendra-phone"
+    },
+    "require": {
+        "php": "^8.4",
+        "misaf/vendra-support": "self.version",
+        "misaf/vendra-user-profile": "self.version",
+        "spatie/laravel-package-tools": "^1.93.1",
+        "ysfkaya/filament-phone-input": "^4.2.1"
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true,
+    "autoload": {
+        "psr-4": {
+            "Misaf\\VendraPhone\\": "src/",
+            "Misaf\\VendraPhone\\Database\\Seeders\\": "database/seeders/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Misaf\\VendraPhone\\Database\\Factories\\": "database/factories/"
+        }
+    },
+    "config": {
+        "allow-plugins": {
+            "pestphp/pest-plugin": true,
+            "php-http/discovery": true,
+            "phpstan/extension-installer": true
+        },
+        "optimize-autoloader": true,
+        "preferred-install": "dist",
+        "sort-packages": true
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Misaf\\VendraPhone\\Providers\\PhoneServiceProvider"
+            ]
+        }
+    },
+    "$schema": "https://getcomposer.org/schema.json"
+}
